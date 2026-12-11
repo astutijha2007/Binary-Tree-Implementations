@@ -1,7 +1,6 @@
  
  // pre order and after deletion//
 
-
 class Node {
     int key, height;
     Node left, right;
@@ -33,6 +32,7 @@ public class Main {
         x.height = 1 + Math.max(height(x.left), height(x.right));
 
         return x;
+
     }
 
     static Node leftRotate(Node x) {
